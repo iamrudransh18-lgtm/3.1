@@ -1,0 +1,13 @@
+body{
+  margin:0;
+  background:#f1f5f9;
+  font-family: 'Inter', sans-serif;
+}
+
+.container{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+  padding:40px;
+}
